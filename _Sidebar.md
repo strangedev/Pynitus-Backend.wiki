@@ -1,5 +1,7 @@
 [[Getting Started|Getting started]]
 
+[[Code Conventions|Code Conventions]]
+
 ***
 
 ### Using Pynitus
