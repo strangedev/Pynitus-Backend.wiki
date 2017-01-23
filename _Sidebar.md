@@ -1,7 +1,5 @@
 [[Getting Started|Getting started]]
 
-[[Code Conventions|Code Conventions]]
-
 ***
 
 ### Using Pynitus
@@ -11,7 +9,17 @@
 
 ### Expanding Pynitus
 
+Adding a Source
+
+Building an Upload Handler
+
+Building a Playback Handler
+
+
+Building a new View
 
 ### Contributing to Pynitus
+
+[[Code Conventions|Code Conventions]]
 
 ***
