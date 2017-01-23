@@ -16,7 +16,7 @@ Building an Upload Handler
 Building a Playback Handler
 
 
-Building a new View
+[[Building a new View|Building a new View]]
 
 ### Contributing to Pynitus
 
