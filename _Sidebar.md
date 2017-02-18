@@ -4,22 +4,22 @@
 
 ### Using Pynitus
 
-[[Configuring Pynitus|Configuring Pynitus]]
+[[Deployment / Installation|Deployment]]
+
+[[Configuration|Configuring Pynitus]]
 
 
-### Expanding Pynitus
+### Pynitus API
 
-Adding a Source
+[[API reference|API reference]]
 
-Building an Upload Handler
+### Expanding
 
-Building a Playback Handler
+Adding a source
 
-
-[[Building a new View|Building a new View]]
-
-### Contributing to Pynitus
+### Contributing
 
 [[Code Conventions|Code Conventions]]
+
 
 ***
