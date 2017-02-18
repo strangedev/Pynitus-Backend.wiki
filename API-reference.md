@@ -57,7 +57,19 @@ A string containing the artists name.
 
 # Endpoints
 
-## /tracks/
+## /tracks
+
+### /all/<int:start>/<int:amount>
+
+### /unimported/<int:start>/<int:amount>
+
+### /unavailable/<int:start>/<int:amount>
+
+### /album/<int:album_id>
+
+### /artist/<int:artist_id>
+
+### /id/<int:track_id>
 
 ## /albums/
 
