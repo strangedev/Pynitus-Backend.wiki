@@ -59,18 +59,91 @@ A string containing the artists name.
 
 ## /tracks
 
-### /all/<int:start>/<int:amount>
+### /all
 
-### /unimported/<int:start>/<int:amount>
+Returns all imported and available tracks.
 
-### /unavailable/<int:start>/<int:amount>
+**http parameters:**
 
-### /album/<int:album_id>
+_int: start_ - - Specifies the id of the first track to be returned. If used, no track with an id lower than start will be returned.
 
-### /artist/<int:artist_id>
+_int: amount_ - - Specifies the amount of tracks to be returned. If left empty, no limit is applied.
 
-### /id/<int:track_id>
+### /unimported
 
-## /albums/
+Returns all tracks that're not fully imported yet.
 
-## /artists/
+**http parameters:**
+
+_int: start_ - - Specifies the id of the first track to be returned. If used, no track with an id lower than start will be returned.
+
+_int: amount_ - - Specifies the amount of tracks to be returned. If left empty, no limit is applied.
+
+### /unavailable
+
+Returns all imported but unavailable tracks.
+
+**http parameters:**
+
+_int: start_ - - Specifies the id of the first track to be returned. If used, no track with an id lower than start will be returned.
+
+_int: amount_ - - Specifies the amount of tracks to be returned. If left empty, no limit is applied.
+
+
+### /album/[int:album_id]
+
+Returns all tracks on the album specified by album_id.
+
+### /artist/[int:artist_id]
+
+Returns all tracks by the artist specified by artist_id.
+
+### /id/[int:track_id]
+
+Returns the track specified by track_id.
+
+## /albums
+
+### /all
+
+Returns all albums that have at least one imported and available track.
+
+**http parameters:**
+
+_int: start_ - - Specifies the id of the first album to be returned. If used, no album with an id lower than start will be returned.
+
+_int: amount_ - - Specifies the amount of albums to be returned. If left empty, no limit is applied.
+
+### /artist/[int:artist_id]
+
+Returns all albums by the artist specified by artist_id.
+
+### /id/[int:album_id]
+
+Returns the album specified by album_id.
+
+## /artists
+
+### /all
+
+Returns all artists that have at least one imported and available track.
+
+**http parameters:**
+
+_int: start_ - - Specifies the id of the first artist to be returned. If used, no artist with an id lower than start will be returned.
+
+_int: amount_ - - Specifies the amount of artists to be returned. If left empty, no limit is applied.
+
+### /id/[int:artist_id]
+
+Returns the artist specified by artist_id.
+
+## /queue
+
+### /items
+
+Returns all tracks that are currently en-queued, excluding the currently playing track.
+
+### /current
+
+Returns the track that is currently playing.
