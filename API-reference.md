@@ -191,3 +191,19 @@ Returns all tracks that are currently en-queued, excluding the currently playing
 ### /current
 
 Returns the track that is currently playing.
+
+### /add
+
+**http parameters:**
+
+_int: track_id_ - - The id of the track to add to the queue
+
+Adds a track to the queue.
+
+### /remove
+
+**http parameters:**
+
+_int: track_id_ - - The id of the track to remove from the queue
+
+Removes a track from the queue.
