@@ -55,6 +55,50 @@ The artist API object the album is from.
 
 A string containing the artists name.
 
+# Error codes
+
+Whenever an action is performed that might not succeed (registering a user, uploading a track, etc.) an error might be returned by the API. An error is indicated by a json response containing a "success" and a "reason" field. In the case of an error, "success" is set to "false". The "reason" field contains an integer error code. Below is a list of all error codes:
+
+### 0 - BAD_REQUEST
+
+The request was malformed and couldn't be completed.
+
+### 1 - INVALID_OBJECT_ID
+
+No object exists with the requested id.
+
+### 100 - UNAUTHORIZED
+
+The user who is logged in with the given session token isn't authorized to perform the requested action.
+
+### 101 - BAD_CREDENTIALS
+
+During login: The given user credentials are not valid.
+
+### 102 - USER_EXISTS
+
+During registration: The username already exists.
+
+### 200 - TRACK_UNAVAILABLE
+
+During /queue/add: The requested Track is not available for playback.
+
+### 201 - NOT_IN_QUEUE
+
+During /queue/remove: The requested Track isn't enqueued.
+
+### 300 - TRACK_EXISTS
+
+During upload: The uploaded track already exists.
+
+### 301 - PLUGIN_ERROR
+
+During upload: The upload plugin encountered an error and the upload couldn't be completed.
+
+### 302 - INVALID_PLUGIN
+
+During upload: The given upload plugin doesn't exist on the server.
+
 # Endpoints
 
 ## /tracks
