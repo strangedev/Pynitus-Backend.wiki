@@ -207,3 +207,27 @@ Adds a track to the queue.
 _int: track_id_ - - The id of the track to remove from the queue
 
 Removes a track from the queue.
+
+## /auth
+
+### /register
+
+**http parameters:**
+
+_int: username_ - - The new user's username.
+
+_int: password_ - - The new user's password.
+
+_int: privilege_ - - _optional_ The new user's privilege level (0 by default).
+
+Creates a new user with the given credentials.
+
+### /login
+
+**http parameters:**
+
+_int: username_ - - The user's username.
+
+_int: password_ - - The user's password.
+
+Logs the user with the given credentials in. Returns a user token on success, which can be passed as the http parameter "token" in every subsequent API request to indicate that the request was performed by the user associated with the token. The token auto-invalidates, the ttl can be set in the config under "user_ttl".
