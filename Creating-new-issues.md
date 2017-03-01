@@ -15,7 +15,7 @@ If you found a bug in the pynitus software, you have to provide us some informat
    
    Please tell us something about your environment, especially on which **platform** (Linux, Windows, macOS) and which **platform-version** (e.g. Windows 10, Linux Debian 8.6, etc.) you are working.
 
-   Another relevant information is the **version** of your **python interpreter** your are working on. You can find this out by running the following code in your terminal while being in the root directory of the Pynitus-Backend:
+   Another relevant information is the **version** of your **python interpreter** you are working on. You can receive this information by running the following code in your terminal while being in the root directory of the Pynitus-Backend:
 
    ```shell
 ~/src/Pynitus-Backend $ ./.pynitus_venv/bin/python --version
@@ -40,6 +40,8 @@ Python 3.6.0
 4. **Fix** [OPTIONAL]
    
    If you are a developer and have a nice idea on how to solve the issue, don't hesitate to tell us about it!
+
+## Template
 
 Underneath is a small *example* how a issue could look like. This can also be used as a copy-and-paste template for a new issue:
 
