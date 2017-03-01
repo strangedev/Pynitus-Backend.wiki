@@ -21,5 +21,6 @@ Adding a source
 
 [[Code Conventions|Code Conventions]]
 
+[[Creating new issues|Creating new issues]]
 
 ***
