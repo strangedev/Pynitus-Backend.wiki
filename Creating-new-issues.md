@@ -1,11 +1,11 @@
-# This page is not completed yet.
+### This page is not completed yet.
 
 Some points that are missing:
 
 -  Describe the different issue types and when to use them
 -  Describe how to create issue types apart from 'bug'
 
-# Creating new issues
+***
 
 On this page you will find some hints on how to create a new issue for this project.
 
